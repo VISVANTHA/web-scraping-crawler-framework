@@ -4,9 +4,9 @@ Minimal, realistic split-version crawler project with a browser UI frontend, Fas
 
 ## Branch
 
-- **Branch name:** `Python_FE3.9_BE3.13`
-- **Frontend Python:** `3.9`
-- **Backend Python:** `3.13`
+- **Branch name:** `Python_FE3.10_BE3.9`
+- **Frontend Python:** `3.10`
+- **Backend Python:** `3.9`
 - **Rule:** Frontend and Backend versions are never equal.
 
 ## Architecture
@@ -30,18 +30,18 @@ docker compose up -d
 
 ```bash
 # Frontend (exact FE version)
-py -3.9 -m venv frontend_python/.venv
+py -3.10 -m venv frontend_python/.venv
 frontend_python/.venv/Scripts/pip install -e "frontend_python[dev]"
 
 # Backend (exact BE version)
-py -3.13 -m venv backend_python/.venv
+py -3.9 -m venv backend_python/.venv
 backend_python/.venv/Scripts/pip install -e "backend_python[dev]"
 ```
 
 ## Frontend build
 
 ```bash
-py -3.9 frontend_python/scripts/build_frontend.py
+py -3.10 frontend_python/scripts/build_frontend.py
 # or
 bash frontend_python/scripts/build_frontend.sh
 ```
@@ -51,7 +51,7 @@ Output: `frontend_python/build/dist/`
 ## Backend build
 
 ```bash
-py -3.13 backend_python/scripts/build_backend.py
+py -3.9 backend_python/scripts/build_backend.py
 # or
 bash backend_python/scripts/build_backend.sh
 ```
@@ -74,7 +74,7 @@ docker compose up frontend
 
 # Native
 set BACKEND_URL=http://127.0.0.1:8090
-py -3.9 -m frontend.web_app
+py -3.10 -m frontend.web_app
 ```
 
 ## Backend run
@@ -85,7 +85,7 @@ docker compose up backend
 
 # Native
 set FIXTURES_ROOT=%CD%\fixtures
-py -3.13 -m backend.api
+py -3.9 -m backend.api
 ```
 
 ## Accessible URLs (when services are running locally)
@@ -109,8 +109,8 @@ Or use the browser UI URL input (defaults to the fixture page).
 ## Test execution
 
 ```bash
-cd frontend_python && PYTHONPATH=src py -3.9 -m pytest -q
-cd backend_python && PYTHONPATH=src py -3.13 -m pytest -q
+cd frontend_python && PYTHONPATH=src py -3.10 -m pytest -q
+cd backend_python && PYTHONPATH=src py -3.9 -m pytest -q
 ```
 
 ## 14 tool execution

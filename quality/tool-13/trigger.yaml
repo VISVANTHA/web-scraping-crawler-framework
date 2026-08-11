@@ -1,7 +1,7 @@
 tool: beniget
 version: "0.4.1"
 language: python
-language_version: "3.9"
+language_version: "3.10"
 technique: "Static Analysis"
 classification: "Def-Use Chains"
 target_files:
