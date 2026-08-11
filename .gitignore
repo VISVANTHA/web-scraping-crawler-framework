@@ -28,3 +28,6 @@ node_modules/
 _repo_inspect/
 py39/
 
+
+quality/tool-14/fixtures/_pydriller_run.py
+
