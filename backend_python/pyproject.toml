@@ -6,7 +6,7 @@ build-backend = "setuptools.build_meta"
 name = "wscf-backend"
 version = "1.0.0"
 description = "Backend crawler API for Web Scraping / Crawler Framework"
-requires-python = "==3.11.*"
+requires-python = "==3.13.*"
 dependencies = [
   "fastapi>=0.110,<1",
   "uvicorn[standard]>=0.27,<1",
