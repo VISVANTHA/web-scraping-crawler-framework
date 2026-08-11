@@ -12,8 +12,8 @@ from pydantic import BaseModel, Field
 from backend import __version__
 from backend.crawler import crawl_url, summarize_crawl
 
-BRANCH_NAME = os.environ.get("BRANCH_NAME", "Python_FE3.13_BE3.10")
-BACKEND_PYTHON = os.environ.get("BACKEND_PYTHON", "3.10")
+BRANCH_NAME = os.environ.get("BRANCH_NAME", "Python_FE3.13_BE3.11")
+BACKEND_PYTHON = os.environ.get("BACKEND_PYTHON", "3.11")
 FRONTEND_PYTHON = os.environ.get("FRONTEND_PYTHON", "3.13")
 
 app = FastAPI(
