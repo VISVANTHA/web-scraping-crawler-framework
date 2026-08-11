@@ -4,9 +4,9 @@ Minimal, realistic split-version crawler project with a browser UI frontend, Fas
 
 ## Branch
 
-- **Branch name:** `Python_FE3.13_BE3.9`
+- **Branch name:** `Python_FE3.13_BE3.10`
 - **Frontend Python:** `3.13`
-- **Backend Python:** `3.9`
+- **Backend Python:** `3.10`
 - **Rule:** Frontend and Backend versions are never equal.
 
 ## Architecture
@@ -34,7 +34,7 @@ py -3.13 -m venv frontend_python/.venv
 frontend_python/.venv/Scripts/pip install -e "frontend_python[dev]"
 
 # Backend (exact BE version)
-py -3.9 -m venv backend_python/.venv
+py -3.10 -m venv backend_python/.venv
 backend_python/.venv/Scripts/pip install -e "backend_python[dev]"
 ```
 
@@ -51,7 +51,7 @@ Output: `frontend_python/build/dist/`
 ## Backend build
 
 ```bash
-py -3.9 backend_python/scripts/build_backend.py
+py -3.10 backend_python/scripts/build_backend.py
 # or
 bash backend_python/scripts/build_backend.sh
 ```
@@ -85,7 +85,7 @@ docker compose up backend
 
 # Native
 set FIXTURES_ROOT=%CD%\fixtures
-py -3.9 -m backend.api
+py -3.10 -m backend.api
 ```
 
 ## Accessible URLs (when services are running locally)
@@ -110,7 +110,7 @@ Or use the browser UI URL input (defaults to the fixture page).
 
 ```bash
 cd frontend_python && PYTHONPATH=src py -3.13 -m pytest -q
-cd backend_python && PYTHONPATH=src py -3.9 -m pytest -q
+cd backend_python && PYTHONPATH=src py -3.10 -m pytest -q
 ```
 
 ## 14 tool execution
