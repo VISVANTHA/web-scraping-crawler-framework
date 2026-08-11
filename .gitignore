@@ -24,3 +24,7 @@ jscpd-report.json
 node_modules/
 *.whl
 *.tar.gz
+
+_repo_inspect/
+py39/
+
