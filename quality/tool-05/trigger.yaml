@@ -1,7 +1,7 @@
 tool: pip-audit
 version: "2.7.3"
 language: python
-language_version: "3.11"
+language_version: "3.12"
 technique: "Software Composition Analysis"
 classification: "Dependency Vulnerability"
 target_files:

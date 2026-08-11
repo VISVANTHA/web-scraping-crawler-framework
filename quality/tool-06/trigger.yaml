@@ -1,7 +1,7 @@
 tool: semgrep-bandit
 version: "1.8.3"
 language: python
-language_version: "3.11"
+language_version: "3.12"
 technique: "Security SAST"
 classification: "Semgrep + Bandit"
 target_files:

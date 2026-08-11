@@ -1,7 +1,7 @@
 tool: crosshair
 version: "0.0.97"
 language: python
-language_version: "3.11"
+language_version: "3.12"
 technique: "Contract Checking"
 classification: "Design-by-Contract"
 target_files:
