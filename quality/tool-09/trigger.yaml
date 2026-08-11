@@ -1,7 +1,7 @@
 tool: cosmic-ray
 version: "8.3.0"
 language: python
-language_version: "3.12"
+language_version: "3.13"
 technique: "Mutation Testing"
 classification: "Mutation Testing"
 target_files:

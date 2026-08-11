@@ -1,7 +1,7 @@
 tool: pymcdc
 version: "0.1.0"
 language: python
-language_version: "3.12"
+language_version: "3.13"
 technique: "Control Flow Testing"
 classification: "MC/DC"
 target_files:

@@ -1,7 +1,7 @@
 tool: coverage.py + beniget
 version: "7.6.0"
 language: python
-language_version: "3.12"
+language_version: "3.13"
 technique: "Coverage + Def-Use"
 classification: "Combined Analysis"
 target_files:
