@@ -1,0 +1,16 @@
+tool: coverage.py
+version: "7.6.0"
+language: python
+language_version: "3.9"
+technique: "Coverage Analysis"
+classification: "Statement/Branch Coverage"
+target_files:
+  - fixtures/calculator.py
+  - fixtures/test_calculator.py
+run:
+  command: "python run_coverage.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

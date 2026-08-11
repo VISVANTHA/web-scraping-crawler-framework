@@ -1,0 +1,16 @@
+tool: pymcdc
+version: "0.1.0"
+language: python
+language_version: "3.9"
+technique: "Control Flow Testing"
+classification: "MC/DC"
+target_files:
+  - fixtures/mcdc_decision.py
+  - fixtures/test_mcdc_decision.py
+run:
+  command: "python run_pymcdc.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

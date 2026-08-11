@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>{{ project_title }}</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+  <div class="page">
+    <header class="hero">
+      <div class="hero-badge">QA Validation UI</div>
+      <h1>{{ project_title }}</h1>
+      <p class="hero-subtitle">Frontend ↔ Backend crawl pipeline with shared quality tools</p>
+    </header>
+
+    <section class="card grid-meta">
+      <div>
+        <span class="label">Branch</span>
+        <strong id="branch-name" data-testid="branch-name">{{ branch_name }}</strong>
+      </div>
+      <div>
+        <span class="label">Frontend Python</span>
+        <strong id="fe-version" data-testid="fe-version">{{ frontend_python }}</strong>
+      </div>
+      <div>
+        <span class="label">Backend Python</span>
+        <strong id="be-version" data-testid="be-version">{{ backend_python }}</strong>
+      </div>
+      <div>
+        <span class="label">Backend URL</span>
+        <strong id="backend-url" data-testid="backend-url">{{ backend_url }}</strong>
+      </div>
+    </section>
+
+    <section class="card">
+      <h2>Crawl / Scrape</h2>
+      <form id="crawl-form" class="crawl-form">
+        <label for="url-input">URL</label>
+        <div class="input-row">
+          <input
+            id="url-input"
+            name="url"
+            type="text"
+            value="fixture://sample_pages/index.html"
+            placeholder="fixture://sample_pages/index.html or https://..."
+            required
+          >
+          <button type="submit" id="crawl-button">Crawl / Scrape</button>
+        </div>
+      </form>
+      <div id="status-bar" class="status idle" role="status">Idle — ready to crawl</div>
+      <div id="error-box" class="error hidden" aria-live="polite"></div>
+    </section>
+
+    <section class="card">
+      <h2>Results</h2>
+      <pre id="results" class="results" data-testid="results">No crawl yet. Submit a URL to see structured results.</pre>
+    </section>
+
+    <section class="card">
+      <h2>Quality Tools Summary</h2>
+      <div id="tools-status" class="tools-status">Loading tool status…</div>
+    </section>
+
+    <footer class="footer">
+      <span>Frontend v{{ frontend_version }}</span>
+      <span>FE ≠ BE version isolation enforced</span>
+    </footer>
+  </div>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>

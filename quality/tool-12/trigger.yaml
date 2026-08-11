@@ -1,0 +1,16 @@
+tool: testmon
+version: "2.1.0"
+language: python
+language_version: "3.9"
+technique: "Test Prioritization"
+classification: "Selective Testing"
+target_files:
+  - fixtures/util_functions.py
+  - fixtures/test_util_functions.py
+run:
+  command: "python run_testmon.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

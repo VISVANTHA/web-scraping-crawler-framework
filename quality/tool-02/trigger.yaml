@@ -1,0 +1,17 @@
+tool: pylint
+version: "4.0.6"
+language: python
+language_version: "3.9"
+technique: "Static Code Analysis"
+classification: "Lint / Rule Violations"
+target_files:
+  - fixtures/lint_violations.py
+  - ../../frontend_python/src
+  - ../../backend_python/src
+run:
+  command: "python run_pylint.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

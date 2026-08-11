@@ -1,0 +1,16 @@
+tool: beniget
+version: "0.4.1"
+language: python
+language_version: "3.9"
+technique: "Static Analysis"
+classification: "Def-Use Chains"
+target_files:
+  - fixtures/def_use_analysis.py
+  - ../../backend_python/src/backend/processor.py
+run:
+  command: "python run_beniget.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

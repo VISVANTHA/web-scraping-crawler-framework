@@ -1,0 +1,16 @@
+tool: semgrep-bandit
+version: "1.8.3"
+language: python
+language_version: "3.9"
+technique: "Security SAST"
+classification: "Semgrep + Bandit"
+target_files:
+  - fixtures/sast_fixture.py
+  - ../../backend_python/src/backend/security_patterns.py
+run:
+  command: "python run_sast.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

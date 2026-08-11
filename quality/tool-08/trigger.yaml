@@ -1,0 +1,16 @@
+tool: cognitive-ast
+version: "0.1.0"
+language: python
+language_version: "3.9"
+technique: "Complexity Analysis"
+classification: "Cognitive Complexity"
+target_files:
+  - fixtures/complexity_sample.py
+  - ../../backend_python/src/backend/processor.py
+run:
+  command: "python run_complexipy.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

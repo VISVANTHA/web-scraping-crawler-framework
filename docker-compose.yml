@@ -1,0 +1,41 @@
+# Version pair: FE=3.9 BE=3.10 (patched per branch)
+services:
+  backend:
+    build:
+      context: .
+      dockerfile: backend_python/Dockerfile
+      args:
+        PYTHON_VERSION: "3.10"
+    environment:
+      BRANCH_NAME: Python_FE3.9_BE3.10
+      FRONTEND_PYTHON: "3.9"
+      BACKEND_PYTHON: "3.10"
+      BACKEND_HOST: "0.0.0.0"
+      BACKEND_PORT: "8090"
+      FIXTURES_ROOT: /fixtures
+    ports:
+      - "8090:8090"
+    healthcheck:
+      test: ["CMD", "python", "-c", "import urllib.request; urllib.request.urlopen('http://127.0.0.1:8090/health')"]
+      interval: 5s
+      timeout: 3s
+      retries: 10
+
+  frontend:
+    build:
+      context: .
+      dockerfile: frontend_python/Dockerfile
+      args:
+        PYTHON_VERSION: "3.9"
+    environment:
+      BRANCH_NAME: Python_FE3.9_BE3.10
+      FRONTEND_PYTHON: "3.9"
+      BACKEND_PYTHON: "3.10"
+      BACKEND_URL: http://backend:8090
+      FRONTEND_HOST: "0.0.0.0"
+      FRONTEND_PORT: "8080"
+    ports:
+      - "8080:8080"
+    depends_on:
+      backend:
+        condition: service_healthy

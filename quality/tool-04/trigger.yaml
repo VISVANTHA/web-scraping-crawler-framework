@@ -1,0 +1,16 @@
+tool: coverage.py + beniget
+version: "7.6.0"
+language: python
+language_version: "3.9"
+technique: "Coverage + Def-Use"
+classification: "Combined Analysis"
+target_files:
+  - fixtures/calculator.py
+  - fixtures/combined_analysis.py
+run:
+  command: "python run_coverage_beniget.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

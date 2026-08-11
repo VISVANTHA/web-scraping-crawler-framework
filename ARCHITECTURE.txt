@@ -1,0 +1,54 @@
+Project:
+Web Scraping / Crawler Framework
+
+Branch:
+Python_FE3.9_BE3.10
+
+Frontend:
+Python 3.9
+
+Backend:
+Python 3.10
+
+Build:
+Frontend Build + Backend Build
+
+Execution:
+
+Browser
+↓
+Frontend
+↓
+Backend API
+↓
+Crawler
+↓
+Scraper
+↓
+Parser
+↓
+Processor
+↓
+Structured Result
+↓
+Frontend
+
+Quality:
+
+Combined Project
+↓
+Shared Quality Layer
+├── Tool 01 — jscpd
+├── Tool 02 — pylint
+├── Tool 03 — coverage.py
+├── Tool 04 — coverage.py + beniget
+├── Tool 05 — pip-audit
+├── Tool 06 — semgrep-bandit
+├── Tool 07 — radon-lizard
+├── Tool 08 — cognitive-ast (complexipy)
+├── Tool 09 — cosmic-ray
+├── Tool 10 — crosshair
+├── Tool 11 — pymcdc
+├── Tool 12 — testmon
+├── Tool 13 — beniget
+└── Tool 14 — pydriller

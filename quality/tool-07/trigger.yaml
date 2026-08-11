@@ -1,0 +1,17 @@
+tool: radon-lizard
+version: "1.17.0"
+language: python
+language_version: "3.9"
+technique: "Complexity Analysis"
+classification: "Cyclomatic Complexity"
+target_files:
+  - fixtures/complexity_sample.py
+  - ../../backend_python/src
+  - ../../frontend_python/src
+run:
+  command: "python run_radon_lizard.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

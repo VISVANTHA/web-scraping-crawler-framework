@@ -1,0 +1,15 @@
+tool: pip-audit
+version: "2.7.3"
+language: python
+language_version: "3.9"
+technique: "Software Composition Analysis"
+classification: "Dependency Vulnerability"
+target_files:
+  - fixtures/requirements.txt
+run:
+  command: "python run_pip_audit.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

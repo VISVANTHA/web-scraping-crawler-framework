@@ -1,0 +1,18 @@
+tool: jscpd
+version: "4.2.5"
+language: python
+language_version: "3.9"
+technique: "Code Quality Auditing"
+classification: "Code Duplication Detection"
+target_files:
+  - fixtures/dup_a.py
+  - fixtures/dup_b.py
+  - ../../frontend_python/src
+  - ../../backend_python/src
+run:
+  command: "python run_jscpd.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true

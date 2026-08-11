@@ -1,0 +1,14 @@
+{
+  "source": "fixture://sample_pages/index.html",
+  "title": "Sample Store Home",
+  "links": [
+    {"href": "product.html", "text": "Featured Product"},
+    {"href": "https://example.com/about", "text": "About"}
+  ],
+  "items": [
+    {"sku": "SKU-100", "name": "Widget Alpha"},
+    {"sku": "SKU-200", "name": "Widget Beta"}
+  ],
+  "page_type": "index",
+  "status": "ok"
+}

@@ -1,0 +1,16 @@
+tool: crosshair
+version: "0.0.97"
+language: python
+language_version: "3.9"
+technique: "Contract Checking"
+classification: "Design-by-Contract"
+target_files:
+  - fixtures/contract_examples.py
+  - ../../backend_python/src/backend/contracts.py
+run:
+  command: "python run_crosshair.py"
+project_paths:
+  - ../../frontend_python/
+  - ../../backend_python/
+expects:
+  - executed: true
