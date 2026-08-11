@@ -1,15 +1,15 @@
-# Version pair: FE=3.13 BE=3.11 (patched per branch)
+# Version pair: FE=3.13 BE=3.12 (patched per branch)
 services:
   backend:
     build:
       context: .
       dockerfile: backend_python/Dockerfile
       args:
-        PYTHON_VERSION: "3.11"
+        PYTHON_VERSION: "3.12"
     environment:
-      BRANCH_NAME: Python_FE3.13_BE3.11
+      BRANCH_NAME: Python_FE3.13_BE3.12
       FRONTEND_PYTHON: "3.13"
-      BACKEND_PYTHON: "3.11"
+      BACKEND_PYTHON: "3.12"
       BACKEND_HOST: "0.0.0.0"
       BACKEND_PORT: "8090"
       FIXTURES_ROOT: /fixtures
@@ -28,9 +28,9 @@ services:
       args:
         PYTHON_VERSION: "3.13"
     environment:
-      BRANCH_NAME: Python_FE3.13_BE3.11
+      BRANCH_NAME: Python_FE3.13_BE3.12
       FRONTEND_PYTHON: "3.13"
-      BACKEND_PYTHON: "3.11"
+      BACKEND_PYTHON: "3.12"
       BACKEND_URL: http://backend:8090
       FRONTEND_HOST: "0.0.0.0"
       FRONTEND_PORT: "8080"
