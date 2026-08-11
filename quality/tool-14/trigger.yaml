@@ -1,7 +1,7 @@
 tool: pydriller
 version: "2.9"
 language: python
-language_version: "3.10"
+language_version: "3.11"
 technique: "Process Mining"
 classification: "Git Churn Analysis"
 target_files:

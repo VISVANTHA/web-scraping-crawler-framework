@@ -1,7 +1,7 @@
 tool: cognitive-ast
 version: "0.1.0"
 language: python
-language_version: "3.10"
+language_version: "3.11"
 technique: "Complexity Analysis"
 classification: "Cognitive Complexity"
 target_files:

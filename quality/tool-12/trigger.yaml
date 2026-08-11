@@ -1,7 +1,7 @@
 tool: testmon
 version: "2.1.0"
 language: python
-language_version: "3.10"
+language_version: "3.11"
 technique: "Test Prioritization"
 classification: "Selective Testing"
 target_files:
