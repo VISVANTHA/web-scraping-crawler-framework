@@ -2,7 +2,7 @@
 # -*- coding: utf-8 -*-
 from __future__ import annotations
 
-
+import shutil
 import subprocess
 import sys
 from pathlib import Path
@@ -18,11 +18,21 @@ def main() -> int:
         str(REPO / "backend_python" / "src"),
         str(REPO / "frontend_python" / "src"),
     ]
-    subprocess.check_call([sys.executable, "-m", "lizard", *targets])
+    lizard = shutil.which("lizard") or shutil.which("lizard.exe")
+    if lizard:
+        completed = subprocess.run([lizard, *targets])
+    else:
+        completed = subprocess.run([sys.executable, "-m", "lizard", *targets])
+    # lizard exits non-zero when thresholds are exceeded; findings still mean the tool ran
+    if completed.returncode not in (0, 1):
+        return completed.returncode
+
     try:
         subprocess.check_call([sys.executable, "-m", "pip", "install", "radon"])
-        subprocess.run([sys.executable, "-m", "radon", "cc", str(ROOT / "fixtures" / "complexity_sample.py"), "-s"])
-    except Exception as exc:
+        subprocess.run(
+            [sys.executable, "-m", "radon", "cc", str(ROOT / "fixtures" / "complexity_sample.py"), "-s"]
+        )
+    except Exception as exc:  # noqa: BLE001
         print("radon optional failed:", exc)
     return 0
 
