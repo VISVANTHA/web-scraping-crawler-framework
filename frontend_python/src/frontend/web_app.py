@@ -11,9 +11,9 @@ from flask import Flask, jsonify, render_template, request
 from frontend import __version__
 from frontend.crawler_client import CrawlerClient
 
-BRANCH_NAME = os.environ.get("BRANCH_NAME", "Python_FE3.11_BE3.12")
+BRANCH_NAME = os.environ.get("BRANCH_NAME", "Python_FE3.11_BE3.13")
 FRONTEND_PYTHON = os.environ.get("FRONTEND_PYTHON", "3.11")
-BACKEND_PYTHON = os.environ.get("BACKEND_PYTHON", "3.12")
+BACKEND_PYTHON = os.environ.get("BACKEND_PYTHON", "3.13")
 BACKEND_URL = os.environ.get("BACKEND_URL", "http://127.0.0.1:8090")
 
 _PACKAGE_ROOT = Path(__file__).resolve().parents[2]
