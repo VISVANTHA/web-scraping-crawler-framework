@@ -2,13 +2,13 @@ Project:
 Web Scraping / Crawler Framework
 
 Branch:
-Python_FE3.11_BE3.9
+Python_FE3.11_BE3.10
 
 Frontend:
 Python 3.11
 
 Backend:
-Python 3.9
+Python 3.10
 
 Build:
 Frontend Build + Backend Build
